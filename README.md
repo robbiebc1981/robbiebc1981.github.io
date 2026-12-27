@@ -1,3 +1,7 @@
+# This website has moved
+
+The current website is https://agribio4crops.github.io/. This repository is retained for path-preserving redirects and old Google verification. Do not rebuild or republish the legacy source on main. Original website backup: `pre-agribio4crops-migration`.
+
 # AgriBio4Crops — Tan Boon Chin Lab
 
 Academic website of Assoc. Prof. Dr. Tan Boon Chin, Universiti Malaya.
